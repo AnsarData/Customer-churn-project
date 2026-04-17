@@ -1,0 +1,4 @@
+customerid,gender,seniorcitizen,partner,dependents,tenure,phoneservice,multiplelines,internetservice,onlinesecurity,onlinebackup,deviceprotection,techsupport,streamingtv,streamingmovies,contract,paperlessbilling,paymentmethod,monthlycharges,totalcharges,churn,tenure_ratio
+7590-VHVEG,Female,0,Yes,No,1,No,No phone service,Dsl,No,Yes,No,No,No,No,Month-to-month,Yes,Electronic check,29.85,29.85,No,0.029411764705882353
+5575-GNVDE,Male,0,No,No,34,Yes,No,DSL,Yes,No,Yes,No,No,No,One year,No,Mailed check,56.95,1889.5,No,1.0
+3668-QPYBK,Male,0,No,No,2,Yes,No,DSL,Yes,No,No,No,No,No,Month-to-month,Yes,Mailed check,53.85,108.15,Yes,0.058823529411764705
